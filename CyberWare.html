@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Botánica - Datos curiosos</title>
+
+  <!-- Fuente estilo 'grafiti' -->
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #0f1720;
+      --card: #0f2230;
+      --accent: #7afcff;
+      --accent2: #ff6ad5;
+      --muted:#9fbcd8;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, #071018 0%, #0f1720 60%);
+      color:#e6f7ff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px;
+    }
+
+    .container{
+      width:100%;
+      max-width:900px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:12px;
+      padding:28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+
+    .header{
+      display:flex;
+      gap:20px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .tag{
+      background: linear-gradient(90deg, rgba(122,252,255,0.12), rgba(255,106,213,0.08));
+      padding:6px 10px;
+      border-radius:8px;
+      font-size:13px;
+      color:var(--muted);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+
+    .graffiti{
+      flex:1 1 100%;
+      text-align:center;
+      font-family: "Permanent Marker", cursive;
+      font-size: clamp(36px, 8vw, 96px);
+      line-height:0.9;
+      color: white;
+      letter-spacing:1px;
+      margin:10px 0 18px 0;
+      text-shadow:
+        0 2px 0 rgba(0,0,0,0.6),
+        0 6px 18px rgba(122,252,255,0.06),
+        0 -2px 30px rgba(255,106,213,0.06);
+      transform: rotate(-1deg);
+    }
+
+    .subtitle{
+      text-align:center;
+      color:var(--muted);
+      margin:0 0 18px 0;
+      font-size:15px;
+    }
+
+    .content{
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:18px;
+      align-items:start;
+    }
+
+    .card{
+      background: rgba(255,255,255,0.02);
+      padding:16px;
+      border-radius:10px;
+      border:1px solid rgba(255,255,255,0.03);
+    }
+
+    h2{margin:0 0 8px 0;color:var(--accent)}
+    p{margin:0 0 12px 0;color:#dff5ff}
+
+    ul{
+      margin:0;
+      padding-left:18px;
+      color:#e6faff;
+      line-height:1.5;
+    }
+
+    .fact-title{font-weight:600;color:var(--accent2);margin-bottom:8px}
+
+    .right{
+      position:relative;
+    }
+
+    .big-plant{
+      width:100%;
+      border-radius:8px;
+      background: linear-gradient(180deg, rgba(122,252,255,0.06), rgba(255,106,213,0.03));
+      padding:12px;
+      text-align:center;
+      color:#041620;
+      font-weight:700;
+      font-size:14px;
+    }
+
+    footer{
+      margin-top:16px;
+      font-size:13px;
+      color:var(--muted);
+      text-align:center;
+    }
+
+    @media (max-width:820px){
+      .content{grid-template-columns:1fr}
+      .right{order: -1}
+      .graffiti{transform:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="tag">Botánica</div>
+      <div class="tag">Datos curiosos</div>
+    </div>
+
+    <div class="graffiti">chat gpt estuvo aqui</div>
+
+    <p class="subtitle">Pequeñas curiosidades de plantas que sorprenden</p>
+
+    <div class="content">
+      <div class="card">
+        <h2>Datos curiosos</h2>
+        <ul>
+          <li><span class="fact-title">Las plantas se comunican:</span> mediante señales químicas por el aire y raíces pueden avisar a otras plantas sobre plagas.</li>
+          <li><span class="fact-title">Algunas plantas 'duermen':</span> muchas hojas se pliegan por la noche (movimientos nyctinásticos) para ahorrar energía.</li>
+          <li><span class="fact-title">Las plantas pueden "moverse" rápido:</span> la <em>Mimosa pudica</em> cierra sus hojas al tacto en segundos.</li>
+          <li><span class="fact-title">Árboles longevos:</span> hay árboles que viven miles de años, como el pino bristlecone.</li>
+          <li><span class="fact-title">Fotosíntesis eficiente:</span> las plantas convierten luz en energía y algunas, como las crasas, almacenan agua en sus tejidos.</li>
+        </ul>
+      </div>
+
+      <aside class="right">
+        <div class="card big-plant">
+          Planta destacada<br>
+          <strong>Rafflesia arnoldii</strong><br>
+          (la flor más grande del mundo)
+        </div>
+
+        <div style="height:12px"></div>
+
+        <div class="card">
+          <h2>¿Qué puedes hacer?</h2>
+          <p>Plantar una maceta con semillas nativas, observar cambios diarios y anotar curiosidades.</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>Creado con cariño por un amante de las plantas</footer>
+  </div>
+</body>
+</html>
